@@ -1,0 +1,542 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background: #f5f7fb;
+
+  color: #1f2937;
+}
+
+
+button,
+input {
+  font: inherit;
+}
+
+
+/* -------------------------------- */
+/* APP */
+/* -------------------------------- */
+
+.app-container {
+
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  padding: 40px 20px;
+
+}
+
+
+/* -------------------------------- */
+/* HERO */
+/* -------------------------------- */
+
+.hero {
+
+  text-align: center;
+
+  padding: 30px 0 40px;
+
+}
+
+.hero h1 {
+
+  margin: 0;
+
+  font-size: 42px;
+
+}
+
+.hero p {
+
+  color: #6b7280;
+
+  font-size: 17px;
+
+  margin-top: 10px;
+
+}
+
+
+/* -------------------------------- */
+/* SEARCH */
+/* -------------------------------- */
+
+.search-box {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-top: 25px;
+
+}
+
+.search-box input {
+
+  width: 280px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  outline: none;
+
+}
+
+.search-box input:focus {
+
+  border-color: #2563eb;
+
+}
+
+
+button {
+
+  border: none;
+
+  border-radius: 8px;
+
+  padding: 10px 16px;
+
+  background: #2563eb;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  opacity: 0.9;
+
+}
+
+button:disabled {
+
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+}
+
+
+/* -------------------------------- */
+/* SECTIONS */
+/* -------------------------------- */
+
+section {
+
+  margin-top: 35px;
+
+}
+
+section h2 {
+
+  margin-bottom: 20px;
+
+}
+
+
+/* -------------------------------- */
+/* JOB CARD */
+/* -------------------------------- */
+
+.jobs {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(320px, 1fr)
+    );
+
+  gap: 18px;
+
+}
+
+
+.job-card {
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  box-shadow:
+    0 2px 8px
+    rgba(0, 0, 0, 0.04);
+
+}
+
+
+.job-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+
+.job-header h3 {
+
+  margin: 0;
+
+  font-size: 20px;
+
+}
+
+
+.job-header p {
+
+  margin: 6px 0;
+
+  color: #6b7280;
+
+}
+
+
+.match {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+}
+
+
+.match-number {
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+}
+
+
+.match-label {
+
+  font-size: 12px;
+
+  color: #6b7280;
+
+}
+
+
+/* -------------------------------- */
+/* SKILLS */
+/* -------------------------------- */
+
+.skills {
+
+  margin-top: 18px;
+
+}
+
+
+.skills h4,
+.skill-gap h4 {
+
+  margin-bottom: 10px;
+
+}
+
+
+.skill-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+}
+
+
+.skill {
+
+  background: #dcfce7;
+
+  color: #166534;
+
+  padding: 6px 10px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+}
+
+
+/* -------------------------------- */
+/* SKILL GAP */
+/* -------------------------------- */
+
+.skill-gap {
+
+  margin-top: 20px;
+
+  padding-top: 18px;
+
+  border-top: 1px solid #e5e7eb;
+
+}
+
+
+.missing-skill-row {
+
+  margin-top: 12px;
+
+}
+
+
+.missing-skill {
+
+  display: inline-block;
+
+  background: #fee2e2;
+
+  color: #991b1b;
+
+  padding: 6px 10px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+}
+
+
+.missing-skill-row button {
+
+  margin-left: 8px;
+
+}
+
+
+/* -------------------------------- */
+/* COURSES */
+/* -------------------------------- */
+
+.courses {
+
+  margin-top: 10px;
+
+}
+
+
+.course-card {
+
+  padding: 12px;
+
+  margin-top: 8px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  background: #f9fafb;
+
+}
+
+
+.course-card strong {
+
+  display: block;
+
+}
+
+
+.course-card p {
+
+  margin: 5px 0 0;
+
+  color: #6b7280;
+
+  font-size: 13px;
+
+}
+
+
+/* -------------------------------- */
+/* GRAPH */
+/* -------------------------------- */
+
+.graph-legend {
+
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 20px;
+
+  padding: 12px 16px;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+}
+
+
+.legend-person {
+
+  color: #2563eb;
+
+}
+
+
+.legend-skill {
+
+  color: #16a34a;
+
+}
+
+
+.legend-job {
+
+  color: #ea580c;
+
+}
+
+
+.legend-company {
+
+  color: #9333ea;
+
+}
+
+
+.graph-container {
+
+  width: 100%;
+
+  height: 700px;
+
+  margin-top: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  background: #fafafa;
+
+}
+
+
+/* -------------------------------- */
+/* LOADING */
+/* -------------------------------- */
+
+.loading {
+
+  text-align: center;
+
+  padding: 30px;
+
+  color: #6b7280;
+
+}
+
+
+/* -------------------------------- */
+/* EMPTY */
+/* -------------------------------- */
+
+.empty {
+
+  text-align: center;
+
+  padding: 40px;
+
+  background: white;
+
+  border-radius: 12px;
+
+  margin-top: 30px;
+
+}
+
+
+.empty p {
+
+  color: #6b7280;
+
+}
+
+
+/* -------------------------------- */
+/* MOBILE */
+/* -------------------------------- */
+
+@media (max-width: 600px) {
+
+  .app-container {
+
+    padding: 25px 15px;
+
+  }
+
+
+  .hero h1 {
+
+    font-size: 32px;
+
+  }
+
+
+  .search-box {
+
+    flex-direction: column;
+
+  }
+
+
+  .search-box input {
+
+    width: 100%;
+
+  }
+
+
+  .search-box button {
+
+    width: 100%;
+
+    margin: 0;
+
+  }
+
+}
